@@ -10,11 +10,11 @@
 
 Ask Codex or Claude Code to investigate a failing test, then close your laptop. Your agent can keep working on your server. Reconnect over SSH in PAC to read the terminal output, review the diff and pick up the conversation.
 
-让 Codex 或 Claude Code 排查一次测试失败，合上电脑后，任务仍能在自己的服务器上继续。回来打开 PAC，通过 SSH 重新连接，就能看到终端输出、逐行检查改动，接着上次的对话往下做。
+让 Codex 或 Claude Code 查查测试为什么没通过。合上电脑，智能体仍能在你的服务器上工作。下次用 PAC 连回来，就能查看终端输出、逐行审阅改动，继续上次的对话。
 
-<p align="center">
+<div align="center">
   <video src="https://github.com/user-attachments/assets/e8b4ddfa-330a-4f5f-bf64-cff402326f62" width="240" controls aria-label="PAC brand film · PAC 品牌短片"></video>
-</p>
+</div>
 
 <p align="center">
   <a href="https://github.com/YEHETAO/PAC/tree/main/docs/showcase">Product gallery</a> &nbsp; · &nbsp;
